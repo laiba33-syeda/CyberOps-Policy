@@ -52,6 +52,9 @@ Write-Host "Wallpaper policy applied." -ForegroundColor Green
 
 # 5. Account Policy Information
 Write-Host "Current local account policy:" -ForegroundColor Cyan
+
+# Policy Version 2 Update
+Write-Host "CyberOps Policy Version 2 Applied Successfully!" -ForegroundColor Cyan
 net accounts
 
 Write-Host "CyberOps Client Policy Completed!" -ForegroundColor Green
